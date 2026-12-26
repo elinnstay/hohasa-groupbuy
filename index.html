@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>호하사 호텔 슬리퍼 2회차 공동구매</title>
-<meta name="description" content="호하사 호텔 슬리퍼 2회차 공동구매 — 수량을 클릭하면 총 입금가가 자동 계산되고, 선택한 수량으로 바로 주문서를 작성합니다.">
+<title>호텔 슬리퍼 2회차 공동구매</title>
+<meta name="description" content="호텔 슬리퍼 2회차 공동구매 — 수량을 클릭하면 총 입금가가 자동 계산되고, 선택한 수량과 유입 경로로 바로 주문서를 작성합니다.">
 <meta name="theme-color" content="#241B15">
 <meta property="og:type" content="website">
-<meta property="og:title" content="호하사 호텔 슬리퍼 2회차 공동구매">
+<meta property="og:title" content="호텔 슬리퍼 2회차 공동구매">
 <meta property="og:description" content="부드러운 테리 원단과 깔끔한 화이트 톤, 객실 품격을 높이는 호텔 슬리퍼 — 클릭하면 총 입금가가 자동 계산됩니다.">
 <meta property="og:image" content="https://elinnstay.github.io/hohasa-groupbuy/images/hero.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,7 +66,7 @@
   .title-rule{width:60px; height:1.5px; background:#B08D57; margin:16px 0 14px; position:relative}
   .title-rule::after{content:""; position:absolute; left:68px; top:-2.5px; width:6px; height:6px; border:1px solid #B08D57; transform:rotate(45deg)}
   .subcopy{font-size:15.5px; line-height:1.7; color:#5A4B3D; letter-spacing:-.1px; word-break:keep-all}
-  .hero-note{margin-top:14px; font-size:10.5px; letter-spacing:2.5px; color:#9A8158}
+  .hero-note{margin-top:14px; font-size:12px; font-weight:700; letter-spacing:.8px; color:#8C7148}
   .hero-photo{margin:20px auto 0; width:min(100%, 330px)}
   .arch-frame{padding:8px; border:1px solid rgba(166,130,78,.78); border-radius:170px 170px 22px 22px;
     background:linear-gradient(180deg, rgba(255, 252, 244, .55), rgba(255, 252, 244, 0));
@@ -227,6 +227,33 @@
   .calc-total dt{font-size:13.5px; font-weight:700; color:#2A201A}
   .calc-total dd{font-size:20px; color:#8A5E1F}
 
+  /* ---------- inflow source ---------- */
+  .source{margin-top:14px; border:1px solid rgba(166,130,78,.6); border-radius:14px; padding:14px;
+    background:linear-gradient(180deg, #FFFCF5, #F7EFDF); box-shadow:0 16px 30px -26px rgba(74, 54, 30, .5)}
+  .source-head{display:flex; justify-content:space-between; align-items:center; gap:8px; padding-bottom:10px; margin-bottom:10px;
+    border-bottom:1px solid rgba(166,130,78,.35)}
+  .source-title{font-family:var(--serif); font-size:16px; color:#2A201A; letter-spacing:.4px}
+  .source-title .source-sub{font-family:var(--sans); font-size:11px; font-weight:700; color:#9A7642; letter-spacing:.4px; margin-left:4px}
+  .source-opt{font-size:9.5px; letter-spacing:1.6px; font-weight:700; color:#9A7642; border:1px solid rgba(166,130,78,.55);
+    border-radius:999px; padding:3px 9px; background:rgba(255,250,238,.7); white-space:nowrap}
+  .source-chips{display:flex; flex-wrap:wrap; gap:6px}
+  .src-chip{min-height:44px; padding:8px 12px; border-radius:999px; border:1.4px solid #B79D70; background:#FFFDF8; color:#4A3D31;
+    font:inherit; font-size:14px; font-weight:700; letter-spacing:-.1px; cursor:pointer; -webkit-tap-highlight-color:transparent;
+    touch-action:manipulation; transition:background .15s ease, color .15s ease, box-shadow .15s ease}
+  .src-chip:hover{background:#F9F2E3}
+  .src-chip[aria-pressed="true"]{background:linear-gradient(180deg, #EED6A0 0%, #D5B273 60%, #C29B56 100%); border-color:#96743E; color:#241B15;
+    box-shadow:0 6px 12px -8px rgba(74,54,30,.55), inset 0 1px 0 rgba(255,255,255,.45)}
+  .src-chip:focus-visible{outline:3px solid rgba(176,141,87,.5); outline-offset:2px}
+  .source-detail{margin-top:10px; display:flex; flex-direction:column; gap:5px}
+  .source-detail label{font-size:12.5px; color:#6B5A49; font-weight:700}
+  .source-detail input{width:100%; height:44px; padding:0 12px; font:inherit; font-size:15.5px; color:#2A201A; background:#FFFDF8;
+    border:1px solid #B79D70; border-bottom:2px solid #96794D; border-radius:8px; outline:none; -webkit-appearance:none; appearance:none}
+  .source-detail input::placeholder{color:#BBA98C}
+  .source-detail input:focus{border-color:#8C6A36; box-shadow:0 0 0 3px rgba(176,141,87,.25)}
+  .source-preview{margin-top:9px; font-size:12.5px; color:#6B4A17; background:rgba(176,141,87,.14); border:1px solid rgba(166,130,78,.4);
+    border-radius:7px; padding:6px 10px; line-height:1.5; word-break:keep-all}
+  .source-note{margin-top:9px; font-size:12px; line-height:1.5; color:#6B5A49; word-break:keep-all}
+
   /* ---------- notices ---------- */
   .notices{margin-top:14px; padding:0 2px; display:flex; flex-direction:column; gap:8px}
   .notice-banner{display:flex; align-items:flex-start; padding:11px 14px; border-radius:9px;
@@ -306,7 +333,7 @@
     .title-rule{width:74px; margin:22px 0 18px}
     .title-rule::after{left:84px}
     .subcopy{font-size:21px; line-height:1.66}
-    .hero-note{margin-top:46px; font-size:12.5px; letter-spacing:2.6px}
+    .hero-note{margin-top:46px; font-size:14px; letter-spacing:1.4px}
     .hero-photo{margin:0; flex:none; width:380px}
     .arch-frame{padding:9px; border-radius:190px 190px 24px 24px}
     .arch-img{border-radius:182px 182px 16px 16px}
@@ -385,6 +412,16 @@
     .calc-total dt{font-size:15px}
     .calc-total dd{font-size:24px}
 
+    .source{padding:16px 22px}
+    .source-title{font-size:18px}
+    .source-title .source-sub{font-size:12px}
+    .source-opt{font-size:10.5px}
+    .source-chips{gap:10px}
+    .src-chip{min-height:46px; padding:8px 20px; font-size:16px}
+    .source-detail input{height:46px; font-size:16px}
+    .source-preview{font-size:13.5px; padding:8px 12px}
+    .source-note{font-size:13px}
+
     .notices{gap:8px}
     .notice-banner{font-size:18px; padding:10px 18px}
     .notice{font-size:15.5px}
@@ -428,22 +465,22 @@
   <!-- hero -->
   <section class="hero">
     <div class="hero-copy">
-      <div class="eyebrow">HOHASA HOTEL AMENITY</div>
+      <div class="eyebrow">HOTEL AMENITY</div>
       <h1>
-        <span>호하사 호텔 슬리퍼</span>
+        <span>호텔 슬리퍼</span>
         <span><span class="accent">2회차</span> 공동구매</span>
       </h1>
       <div class="title-rule"></div>
       <p class="subcopy">부드러운 테리 원단과 깔끔한 화이트 톤,<br>객실 품격을 높이는 호텔 슬리퍼</p>
-      <div class="hero-note">PURE WHITE TERRY · FOR GUEST ROOMS</div>
+      <div class="hero-note">호하사 · 이안스쿨 · 스테이 · 지인 공동구매</div>
     </div>
     <div class="hero-photo">
       <div class="arch-frame">
         <div class="arch-img">
-          <img src="images/hero.png" width="864" height="1152" alt="호하사 화이트 테리 호텔 슬리퍼 한 켤레">
+          <img src="images/hero.png" width="864" height="1152" alt="화이트 테리 호텔 슬리퍼 한 켤레">
         </div>
       </div>
-      <div class="photo-cap">HOHASA TERRY SLIPPER · 2ND EDITION</div>
+      <div class="photo-cap">TERRY SLIPPER · 2ND EDITION</div>
     </div>
   </section>
 
@@ -581,13 +618,33 @@
     <div class="notice"><span class="dia" aria-hidden="true"></span><span>수량 마감 후 입금계좌 안내 및 순차 발송됩니다.</span></div>
   </section>
 
+  <!-- inflow source -->
+  <section class="source" id="source" aria-label="유입 경로">
+    <div class="source-head">
+      <span class="source-title">어디서 오셨나요?<span class="source-sub">유입 경로</span></span>
+      <span class="source-opt">선택</span>
+    </div>
+    <div class="source-chips" role="group" aria-label="유입 경로 선택 (선택하지 않아도 됩니다)">
+      <button type="button" class="src-chip" data-src="hohasa" aria-pressed="false">호하사</button>
+      <button type="button" class="src-chip" data-src="ian" aria-pressed="false">이안스쿨</button>
+      <button type="button" class="src-chip" data-src="friend" aria-pressed="false">지인 소개</button>
+      <button type="button" class="src-chip" data-src="other" aria-pressed="false">기타</button>
+    </div>
+    <div class="source-detail" id="srcDetail" hidden>
+      <label for="srcDetailInput" id="srcDetailLabel">소개해 주신 분 (선택)</label>
+      <input id="srcDetailInput" type="text" maxlength="40" autocomplete="off" enterkeyhint="done" placeholder="예: 홍길동">
+    </div>
+    <div class="source-preview" id="srcPreview" hidden></div>
+    <div class="source-note">고르지 않아도 주문서에서 직접 적을 수 있어요.</div>
+  </section>
+
   <!-- order CTA -->
   <section class="cta" id="order" aria-label="주문서 작성">
     <div class="cta-eyebrow">ORDER FORM</div>
     <div class="cta-row">
       <div>
         <h2 class="cta-title">2회차 공동구매 주문서 작성하기</h2>
-        <p class="cta-sub">버튼을 누르면 선택한 박스 수량과 배송 지역이 주문서에 자동으로 채워집니다.</p>
+        <p class="cta-sub">버튼을 누르면 선택한 박스 수량·배송 지역과 유입 경로가 주문서에 자동으로 채워집니다.</p>
       </div>
       <a class="btn cta-btn order-btn" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLScBoPBsjhhVGDY51oibPZmMElPGEjbTU3uRVNkJimmtPt9wyQ/viewform">선택한 수량으로 주문서 작성하기 <span class="arrow" aria-hidden="true">→</span></a>
     </div>
@@ -599,7 +656,7 @@
 
   <div class="footer">
     <div class="fline"></div>
-    <div class="ftext">HOHASA · HOTEL SLIPPER · GROUP PURCHASE 2ND EDITION</div>
+    <div class="ftext">HOTEL SLIPPER · GROUP PURCHASE 2ND EDITION</div>
     <div class="fline"></div>
   </div>
 </main>
@@ -620,6 +677,7 @@
   'use strict';
 
   var FORM_BASE = 'https://docs.google.com/forms/d/e/1FAIpQLScBoPBsjhhVGDY51oibPZmMElPGEjbTU3uRVNkJimmtPt9wyQ/viewform';
+  var ENTRY_SOURCE = 'entry.1212647653';   // 유입 경로 (단답형, 선택 시 pre-fill)
   var ENTRY_BOX = 'entry.1104562555';      // 박스 수량 (단답형)
   var ENTRY_REGION = 'entry.200339940';    // 배송 지역 구분 (객관식)
   var REGION_NORMAL = '일반 지역 (박스당 6,600원)';
@@ -633,7 +691,7 @@
 
   function fmt(n) { return Number(n).toLocaleString('ko-KR'); }
 
-  var state = { boxes: 0, source: null, jeju: false, invalid: 0 };
+  var state = { boxes: 0, source: null, jeju: false, invalid: 0, inflow: null, inflowDetail: '' };
 
   var rows = Array.prototype.slice.call(document.querySelectorAll('.trow'));
   var directRow = document.getElementById('directRow');
@@ -644,6 +702,11 @@
   var directWarn = document.getElementById('directWarn');
   var jeju = document.getElementById('jeju');
   var jejuToggle = document.getElementById('jejuToggle');
+  var srcChips = Array.prototype.slice.call(document.querySelectorAll('.src-chip'));
+  var srcDetail = document.getElementById('srcDetail');
+  var srcDetailLabel = document.getElementById('srcDetailLabel');
+  var srcDetailInput = document.getElementById('srcDetailInput');
+  var srcPreview = document.getElementById('srcPreview');
 
   var els = {
     sumMain: document.getElementById('sumMain'),
@@ -659,12 +722,24 @@
   };
   var orderBtns = Array.prototype.slice.call(document.querySelectorAll('.order-btn'));
 
+  function inflowValue() {
+    var d = state.inflowDetail.trim();
+    if (state.inflow === 'hohasa') return '호하사';
+    if (state.inflow === 'ian') return '이안스쿨';
+    if (state.inflow === 'friend') return d ? ('지인 소개 (' + d + '님)') : '지인 소개';
+    if (state.inflow === 'other') return d;
+    return '';
+  }
+
   function formUrl() {
-    if (!state.boxes) return FORM_BASE;
+    var inflow = inflowValue();
+    var srcParam = inflow ? ('&' + ENTRY_SOURCE + '=' + encodeURIComponent(inflow)) : '';
+    if (!state.boxes) return FORM_BASE + (srcParam ? ('?usp=pp_url' + srcParam) : '');
     var region = state.jeju ? REGION_JEJU : REGION_NORMAL;
     return FORM_BASE + '?usp=pp_url'
       + '&' + ENTRY_BOX + '=' + encodeURIComponent(String(state.boxes))
-      + '&' + ENTRY_REGION + '=' + encodeURIComponent(region);
+      + '&' + ENTRY_REGION + '=' + encodeURIComponent(region)
+      + srcParam;
   }
 
   function setVal(el, text, empty) {
@@ -710,6 +785,23 @@
     }
 
     jejuToggle.classList.toggle('checked', state.jeju);
+
+    // 유입 경로 선택 UI
+    srcChips.forEach(function (c) {
+      c.setAttribute('aria-pressed', state.inflow === c.getAttribute('data-src') ? 'true' : 'false');
+    });
+    var needDetail = state.inflow === 'friend' || state.inflow === 'other';
+    srcDetail.hidden = !needDetail;
+    if (state.inflow === 'friend') {
+      srcDetailLabel.textContent = '소개해 주신 분 (선택)';
+      srcDetailInput.placeholder = '예: 홍길동';
+    } else if (state.inflow === 'other') {
+      srcDetailLabel.textContent = '어디서 보셨나요? (직접 입력)';
+      srcDetailInput.placeholder = '예: OO호텔 / OO카페 / OO단체';
+    }
+    var inflow = inflowValue();
+    srcPreview.hidden = !inflow;
+    if (inflow) srcPreview.textContent = '주문서 ‘유입 경로’ 칸에 ‘' + inflow + '’ 자동 입력';
 
     if (active) {
       var product = b * PRODUCT, vat = b * VAT, ship = b * SHIP;
@@ -802,6 +894,26 @@
 
   jeju.addEventListener('change', function () {
     state.jeju = jeju.checked;
+    render();
+  });
+
+  srcChips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var v = c.getAttribute('data-src');
+      if (state.inflow === v) {
+        state.inflow = null;
+        state.inflowDetail = '';
+        srcDetailInput.value = '';
+      } else {
+        state.inflow = v;
+        state.inflowDetail = '';
+        srcDetailInput.value = '';
+      }
+      render();
+    });
+  });
+  srcDetailInput.addEventListener('input', function () {
+    state.inflowDetail = srcDetailInput.value;
     render();
   });
 
