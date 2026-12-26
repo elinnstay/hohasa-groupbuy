@@ -67,6 +67,7 @@
   .title-rule::after{content:""; position:absolute; left:68px; top:-2.5px; width:6px; height:6px; border:1px solid #B08D57; transform:rotate(45deg)}
   .subcopy{font-size:15.5px; line-height:1.7; color:#5A4B3D; letter-spacing:-.1px; word-break:keep-all}
   .hero-note{margin-top:14px; font-size:12px; font-weight:700; letter-spacing:.8px; color:#8C7148}
+  .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0}
   .hero-photo{margin:20px auto 0; width:min(100%, 330px)}
   .arch-frame{padding:8px; border:1px solid rgba(166,130,78,.78); border-radius:170px 170px 22px 22px;
     background:linear-gradient(180deg, rgba(255, 252, 244, .55), rgba(255, 252, 244, 0));
@@ -236,14 +237,6 @@
   .source-title .source-sub{font-family:var(--sans); font-size:11px; font-weight:700; color:#9A7642; letter-spacing:.4px; margin-left:4px}
   .source-opt{font-size:9.5px; letter-spacing:1.6px; font-weight:700; color:#9A7642; border:1px solid rgba(166,130,78,.55);
     border-radius:999px; padding:3px 9px; background:rgba(255,250,238,.7); white-space:nowrap}
-  .source-chips{display:flex; flex-wrap:wrap; gap:6px}
-  .src-chip{min-height:44px; padding:8px 12px; border-radius:999px; border:1.4px solid #B79D70; background:#FFFDF8; color:#4A3D31;
-    font:inherit; font-size:14px; font-weight:700; letter-spacing:-.1px; cursor:pointer; -webkit-tap-highlight-color:transparent;
-    touch-action:manipulation; transition:background .15s ease, color .15s ease, box-shadow .15s ease}
-  .src-chip:hover{background:#F9F2E3}
-  .src-chip[aria-pressed="true"]{background:linear-gradient(180deg, #EED6A0 0%, #D5B273 60%, #C29B56 100%); border-color:#96743E; color:#241B15;
-    box-shadow:0 6px 12px -8px rgba(74,54,30,.55), inset 0 1px 0 rgba(255,255,255,.45)}
-  .src-chip:focus-visible{outline:3px solid rgba(176,141,87,.5); outline-offset:2px}
   .source-detail{margin-top:10px; display:flex; flex-direction:column; gap:5px}
   .source-detail label{font-size:12.5px; color:#6B5A49; font-weight:700}
   .source-detail input{width:100%; height:44px; padding:0 12px; font:inherit; font-size:15.5px; color:#2A201A; background:#FFFDF8;
@@ -416,8 +409,6 @@
     .source-title{font-size:18px}
     .source-title .source-sub{font-size:12px}
     .source-opt{font-size:10.5px}
-    .source-chips{gap:10px}
-    .src-chip{min-height:46px; padding:8px 20px; font-size:16px}
     .source-detail input{height:46px; font-size:16px}
     .source-preview{font-size:13.5px; padding:8px 12px}
     .source-note{font-size:13px}
@@ -472,7 +463,7 @@
       </h1>
       <div class="title-rule"></div>
       <p class="subcopy">부드러운 테리 원단과 깔끔한 화이트 톤,<br>객실 품격을 높이는 호텔 슬리퍼</p>
-      <div class="hero-note">호하사 · 이안스쿨 · 스테이 · 지인 공동구매</div>
+      <div class="hero-note">PURE WHITE TERRY · 호텔 어메니티 공동구매</div>
     </div>
     <div class="hero-photo">
       <div class="arch-frame">
@@ -611,7 +602,7 @@
 
   <!-- notices -->
   <section class="notices" aria-label="공지">
-    <div class="notice-banner"><span class="dia" aria-hidden="true"></span><span>수량 취합 후 발송(수령)까지 약 2주 소요됩니다.</span></div>
+    <div class="notice-banner"><span class="dia" aria-hidden="true"></span><span>수량 취합 후 발송(수령)까지 약 1개월 소요됩니다.</span></div>
     <div class="notice first"><span class="dia" aria-hidden="true"></span><span>총 6,000개(60박스) 이상 모이면 입금 계좌를 공지 후 순차 발송됩니다.<span class="notice-sub">※ 6,000개(60박스) 미만 시 공구가 취소될 수 있으니 넉넉히 주문해 주세요.</span></span></div>
     <div class="notice"><span class="dia" aria-hidden="true"></span><span>전 품목 부가세 포함 금액이며 세금계산서 발행 가능합니다.</span></div>
     <div class="notice"><span class="dia" aria-hidden="true"></span><span>제주·도서산간 지역은 추가 배송비 4,000원이 발생합니다.</span></div>
@@ -621,21 +612,15 @@
   <!-- inflow source -->
   <section class="source" id="source" aria-label="유입 경로">
     <div class="source-head">
-      <span class="source-title">어디서 오셨나요?<span class="source-sub">유입 경로</span></span>
+      <span class="source-title">어디서 보고 신청하시나요?<span class="source-sub">유입 경로</span></span>
       <span class="source-opt">선택</span>
     </div>
-    <div class="source-chips" role="group" aria-label="유입 경로 선택 (선택하지 않아도 됩니다)">
-      <button type="button" class="src-chip" data-src="hohasa" aria-pressed="false">호하사</button>
-      <button type="button" class="src-chip" data-src="ian" aria-pressed="false">이안스쿨</button>
-      <button type="button" class="src-chip" data-src="friend" aria-pressed="false">지인 소개</button>
-      <button type="button" class="src-chip" data-src="other" aria-pressed="false">기타</button>
-    </div>
-    <div class="source-detail" id="srcDetail" hidden>
-      <label for="srcDetailInput" id="srcDetailLabel">소개해 주신 분 (선택)</label>
-      <input id="srcDetailInput" type="text" maxlength="40" autocomplete="off" enterkeyhint="done" placeholder="예: 홍길동">
+    <div class="source-detail" id="srcDetail">
+      <label for="srcInflowInput" class="sr-only">유입 경로 (어디서 보고 신청하시나요?)</label>
+      <input id="srcInflowInput" type="text" maxlength="40" autocomplete="off" enterkeyhint="done" placeholder="예: 모임명 또는 소개해 주신 분 성함" aria-describedby="srcNote">
     </div>
     <div class="source-preview" id="srcPreview" hidden></div>
-    <div class="source-note">고르지 않아도 주문서에서 직접 적을 수 있어요.</div>
+    <div class="source-note" id="srcNote">비워 두어도 주문서에서 직접 적을 수 있어요.</div>
   </section>
 
   <!-- order CTA -->
@@ -691,7 +676,7 @@
 
   function fmt(n) { return Number(n).toLocaleString('ko-KR'); }
 
-  var state = { boxes: 0, source: null, jeju: false, invalid: 0, inflow: null, inflowDetail: '' };
+  var state = { boxes: 0, source: null, jeju: false, invalid: 0, inflowText: '' };
 
   var rows = Array.prototype.slice.call(document.querySelectorAll('.trow'));
   var directRow = document.getElementById('directRow');
@@ -702,10 +687,7 @@
   var directWarn = document.getElementById('directWarn');
   var jeju = document.getElementById('jeju');
   var jejuToggle = document.getElementById('jejuToggle');
-  var srcChips = Array.prototype.slice.call(document.querySelectorAll('.src-chip'));
-  var srcDetail = document.getElementById('srcDetail');
-  var srcDetailLabel = document.getElementById('srcDetailLabel');
-  var srcDetailInput = document.getElementById('srcDetailInput');
+  var inflowInput = document.getElementById('srcInflowInput');
   var srcPreview = document.getElementById('srcPreview');
 
   var els = {
@@ -723,12 +705,7 @@
   var orderBtns = Array.prototype.slice.call(document.querySelectorAll('.order-btn'));
 
   function inflowValue() {
-    var d = state.inflowDetail.trim();
-    if (state.inflow === 'hohasa') return '호하사';
-    if (state.inflow === 'ian') return '이안스쿨';
-    if (state.inflow === 'friend') return d ? ('지인 소개 (' + d + '님)') : '지인 소개';
-    if (state.inflow === 'other') return d;
-    return '';
+    return state.inflowText.replace(/\s+/g, ' ').trim();
   }
 
   function formUrl() {
@@ -786,19 +763,7 @@
 
     jejuToggle.classList.toggle('checked', state.jeju);
 
-    // 유입 경로 선택 UI
-    srcChips.forEach(function (c) {
-      c.setAttribute('aria-pressed', state.inflow === c.getAttribute('data-src') ? 'true' : 'false');
-    });
-    var needDetail = state.inflow === 'friend' || state.inflow === 'other';
-    srcDetail.hidden = !needDetail;
-    if (state.inflow === 'friend') {
-      srcDetailLabel.textContent = '소개해 주신 분 (선택)';
-      srcDetailInput.placeholder = '예: 홍길동';
-    } else if (state.inflow === 'other') {
-      srcDetailLabel.textContent = '어디서 보셨나요? (직접 입력)';
-      srcDetailInput.placeholder = '예: OO호텔 / OO카페 / OO단체';
-    }
+    // 유입 경로 자유 입력 UI
     var inflow = inflowValue();
     srcPreview.hidden = !inflow;
     if (inflow) srcPreview.textContent = '주문서 ‘유입 경로’ 칸에 ‘' + inflow + '’ 자동 입력';
@@ -897,23 +862,8 @@
     render();
   });
 
-  srcChips.forEach(function (c) {
-    c.addEventListener('click', function () {
-      var v = c.getAttribute('data-src');
-      if (state.inflow === v) {
-        state.inflow = null;
-        state.inflowDetail = '';
-        srcDetailInput.value = '';
-      } else {
-        state.inflow = v;
-        state.inflowDetail = '';
-        srcDetailInput.value = '';
-      }
-      render();
-    });
-  });
-  srcDetailInput.addEventListener('input', function () {
-    state.inflowDetail = srcDetailInput.value;
+  inflowInput.addEventListener('input', function () {
+    state.inflowText = inflowInput.value;
     render();
   });
 
